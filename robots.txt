@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quakeialightning.github.io/hestia-mod-manager-mod-library-organizes-loca/sitemap.xml
